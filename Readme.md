@@ -1,4 +1,4 @@
-![Animated Developer Banner](assets/banners/fullstack/fullstack-01.gif)
+![Animated Developer Banner](assets/banners/data/data-03-orange.gif)
 
 <div align="center">
 <h1>Suryakumar</h1>
