@@ -1,4 +1,4 @@
-![Animated Developer Banner](assets/banners/data/data-03-orange.gif)
+![Animated Developer Banner](assets/banners/programming/programming-04-cyberpunk.gif)
 
 <div align="center">
 <h1>Suryakumar</h1>
@@ -17,18 +17,6 @@
 <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,python,fastapi,sqlite,mysql,git,github,vscode&theme=dark&perline=6" alt="HTML, CSS, JavaScript, React, Tailwind CSS, Python, FastAPI, SQLite, MySQL, Git, GitHub, VS Code" />
 </p>
 
-
-<h2 align="center">GitHub Stats</h2>
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Suryakumar45&amp;show_icons=true&amp;theme=radical" alt="GitHub Stats" />
-</p>
-
-<h2 align="center">Top Languages</h2>
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Suryakumar45&amp;layout=compact&amp;theme=radical" alt="Top Languages" />
-</p>
 
 <h2 align="center">Contribution Stats</h2>
 
